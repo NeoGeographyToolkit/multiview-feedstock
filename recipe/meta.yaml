@@ -1,3 +1,9 @@
+# RETIRED. MultiView is no longer built as one package. Its components are built
+# by these feedstocks, which the ASP conda package (stereopipeline-feedstock) uses:
+#   theia-feedstock       TheiaSfM (NeoGeographyToolkit/TheiaSfM)
+#   voxblox-feedstock     voxblox meshing (with minkindr)
+#   texrecon-feedstock    texrecon (mvs-texturing, with mve, mapmap_cpu, rayint)
+#   cgal_tools-feedstock  mesh tools (fill_holes, smoothe_mesh, etc.)
 {% set version = "asp_3.6.0_alpha" %} # dependencies synched up to this version of ASP
 package:
     name: multiview
